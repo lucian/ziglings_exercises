@@ -7,3 +7,9 @@
 
 # Leave this in here for older zig versions
 /zig-cache/
+
+/result
+/exercises/result
+
+# emacs
+*#*#
